@@ -1,0 +1,41 @@
+# Google Internship Data Science Project
+
+My ongoing Google internship project featuring data analysis and machine learning using Google Colab notebooks.
+
+## 📊 Overview
+
+This project includes exploratory data analysis (EDA), Python programming with pandas/matplotlib/seaborn, SQL querying, and data visualization techniques. Built while learning data science concepts including algorithms, data mining, and machine learning.
+
+## 🛠️ Technologies Used
+
+- **Language:** Python
+- **Platform:** Google Colab
+- **Libraries:** pandas, matplotlib, seaborn, numpy, scikit-learn
+- **Database:** SQL
+
+## 📁 Project Structure
+google-internship-data-science-project/
+├── google-internship-data-science-project.ipynb # Main notebook
+├── README.md # This file
+└── (other data files if any)
+
+## 🚀 How to Use
+
+1. Open the notebook in **Google Colab**
+2. Run the cells sequentially
+3. Explore the data analysis and visualizations
+
+## 📝 Key Features
+
+- Exploratory Data Analysis (EDA)
+- Data visualization and charts
+- Statistical analysis
+- Machine learning experiments
+
+## 📄 License
+
+This project is for educational purposes as part of my internship.
+
+---
+
+Built by **Sadhasivan S** during Internship 2026
