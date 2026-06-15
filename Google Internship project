@@ -1,41 +1,129 @@
-# Google Internship Data Science Project
+💳 Credit Card Fraud Detection Using Machine Learning
+📌 Project Overview
+  This project focuses on developing an end-to-end machine learning solution to detect fraudulent 
+credit card transactions. The workflow covers data preprocessing, exploratory data analysis (EDA), 
+handling class imbalance using SMOTE, training an XGBoost classifier, evaluating model performance, 
+and predicting fraud on new transaction data.
 
-My ongoing Google internship project featuring data analysis and machine learning using Google Colab notebooks.
+  The main objective is to identify suspicious transactions accurately and support financial institutions 
+in minimizing fraud-related losses.
 
-## 📊 Overview
+🎯 Problem Statement
+  Credit card fraud detection is a challenging classification problem due to the highly imbalanced 
+nature of transaction data, where fraudulent transactions occur much less frequently than legitimate 
+ones. This project aims to build a robust classification model capable of accurately distinguishing 
+fraudulent activities from normal transactions.
 
-This project includes exploratory data analysis (EDA), Python programming with pandas/matplotlib/seaborn, SQL querying, and data visualization techniques. Built while learning data science concepts including algorithms, data mining, and machine learning.
+📊 Dataset Features
+The dataset contains important transaction-related attributes such as:
 
-## 🛠️ Technologies Used
+  Transaction Amount
+  Transaction Hour
+  Merchant Category
+  Foreign Transaction Status
+  Location Mismatch
+  Device Trust Score
+  Transaction Velocity (Last 24 Hours)
+  Cardholder Age
+  Fraud Label (Target Variable)
 
-- **Language:** Python
-- **Platform:** Google Colab
-- **Libraries:** pandas, matplotlib, seaborn, numpy, scikit-learn
-- **Database:** SQL
+🛠 Project Workflow
 
-## 📁 Project Structure
-google-internship-data-science-project/
-├── google-internship-data-science-project.ipynb # Main notebook
-├── README.md # This file
-└── (other data files if any)
+1. Data Understanding & Exploration
+  Loaded and examined the transaction dataset.
+  Checked dataset shape, data types, missing values, and statistical summaries.
+  Understood the distribution of fraud and non-fraud transactions.
 
-## 🚀 How to Use
+2. Data Cleaning & Preprocessing
+  Removed unnecessary features.
+  Encoded categorical variables using Label Encoding.
+  Prepared the dataset for machine learning.
 
-1. Open the notebook in **Google Colab**
-2. Run the cells sequentially
-3. Explore the data analysis and visualizations
+3. Exploratory Data Analysis (EDA)
+Performed detailed visual analysis using Matplotlib and Seaborn:
+  Transaction amount distribution analysis.
+  Fraud vs non-fraud comparison.
+  Analysis of transaction time patterns.
+  Foreign transaction and location mismatch analysis.
+  Device trust score and transaction velocity analysis.
+  Correlation heatmap for feature relationships
 
-## 📝 Key Features
+4. Handling Class Imbalance
+  Identified the imbalance between fraudulent and legitimate transactions.
+Applied SMOTE (Synthetic Minority Oversampling Technique) to create a balanced dataset and improve 
+model learning.
 
-- Exploratory Data Analysis (EDA)
-- Data visualization and charts
-- Statistical analysis
-- Machine learning experiments
+5. Feature Selection & Data Splitting
+  Selected relevant features for prediction.
+  Split the dataset into training and testing datasets.
 
-## 📄 License
+6. XGBoost Model Development
+  Implemented the XGBoost Classifier for fraud prediction.
+  Trained the model using the processed and balanced dataset.
+  Utilized XGBoost’s gradient boosting technique to improve classification performance and capture 
+complex transaction patterns.
 
-This project is for educational purposes as part of my internship.
+7. Model Evaluation
+The model performance was measured using:
 
----
+    Accuracy Score
+    Precision
+    Recall
+    F1-Score
+    Confusion Matrix
+    ROC-AUC Score
 
-Built by **Sadhasivan S** during Internship 2026
+These evaluation metrics provide a better understanding of the model’s ability to identify 
+fraudulent transactions while reducing false predictions.
+
+🔮 Fraud Prediction System
+
+The final trained XGBoost model accepts new transaction details as input and predicts whether the 
+transaction is:
+
+✅ Legitimate Transaction
+🚨 Fraudulent Transaction
+🧰 Technologies & Libraries Used
+
+Programming Language
+  Python
+Data Analysis & Processing
+  Pandas
+  NumPy
+Data Visualization
+  Matplotlib
+  Seaborn
+Machine Learning & Modeling
+  Scikit-learn
+  XGBoost
+Imbalanced-learn (SMOTE)
+
+
+📈 Project Outcomes
+  Developed a complete fraud detection pipeline from raw data to prediction.
+  Performed detailed exploratory data analysis to understand fraud patterns.
+  Solved the class imbalance problem using SMOTE.
+  Built a high-performance XGBoost model for fraud classification.
+  Evaluated the model using multiple classification metrics.
+  Created a predictive system capable of detecting fraud in new transactions.
+
+🚀 Future Improvements
+  Hyperparameter tuning using GridSearchCV or Optuna.
+  Deploying the model using Streamlit or Flask.
+  Integrating real-time transaction monitoring.
+  Experimenting with advanced anomaly detection techniques.
+
+## 🙏 Credits
+This project was developed during my Data Science internship journey as a practical application of 
+machine learning concepts and real-world problem-solving.
+
+Through this project, I gained hands-on experience in data preprocessing, exploratory data 
+analysis (EDA), handling imbalanced datasets using SMOTE, building an XGBoost machine learning model, 
+evaluating model performance, and developing a fraud prediction system.
+
+**Developed by:**  
+**Sadhasivan S**  
+B.Sc Data Science Student | Aspiring Data Scientist
+
+Special thanks to my internship mentors, the open-source community, and the creators of the 
+Python libraries and tools that supported this project.
